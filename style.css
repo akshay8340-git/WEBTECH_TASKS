@@ -1,0 +1,235 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.first {
+    height: 20vh;
+    width: 20vh;
+    background-color: #3498db;
+}
+
+.second {
+    height: 20vh;
+    width: 20vh;
+    background-color: rgb(125, 125, 125);
+}
+
+.third {
+    height: 20vh;
+    width: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.thirdbutton:hover {
+    background-color: hsl(200, 100%, 100);
+}
+
+
+.fourth {
+    height: 15vh;
+    background-color: teal;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.firstnav {
+    background-color: teal;
+    width: 50%;
+}
+
+.secondnav {
+    background-color: tomato;
+    width: 50%;
+}
+
+.fifth {
+    display: flex;
+}
+
+.firstbox {
+    height: 20vh;
+    width: 20vw;
+    background-color: #12414f;
+
+}
+
+.secondbox {
+    height: 20vh;
+    width: 20vw;
+    background-color: rgb(134, 34, 43blue);
+
+}
+
+.thirdbox {
+    height: 20vh;
+    width: 20vw;
+    background-color: hsl(100, 50%, 43);
+
+}
+
+.seventh {
+    /* height: 20vh;
+    width: 20vw;
+    background-color: aqua;
+    border: 1px solid red;
+    padding: 100px; */
+
+    padding: 40px;
+    border: 5px solid rgb(218, 24, 24);
+    background-color: lightblue;
+
+}
+
+.ninth {
+    height: 40vh;
+    width: 30vh;
+    border: 15px solid;
+    background-color: aqua;
+
+}
+
+
+.tenth {
+    background-color: #222;
+    color: #f1f1f1;
+    padding: 15px 20px;
+
+    font-family: Arial, sans-serif;
+}
+
+.eleven {
+    color: blue;
+    border: 3px solid currentColor;
+    padding: 15px;
+    width: 200px;
+}
+
+.twelth {
+    height: 100px;
+    width: 300px;
+    color: #3498db;
+}
+
+.item1 {
+    color: rgb(219, 169, 84);
+}
+
+.thirteen {
+    height: 40vh;
+    width: 40vh;
+    background-color: beige;
+    display: flex;
+    align-items: center;
+}
+
+.thirteen>p {
+    text-align: center;
+}
+
+.fourteen {
+    height: 200px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    background-color: black;
+}
+
+.fourteen>p {
+    text-transform: lowercase;
+    text-align: center;
+    color: aliceblue;
+}
+
+
+.left {
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+}
+
+.center {
+    text-align: center;
+}
+
+
+.underline {
+    text-decoration: underline;
+}
+
+.overline {
+    text-decoration: overline;
+}
+
+.line-through {
+    text-decoration: line-through;
+}
+
+.seventeen>button:hover {
+    height: 50px;
+    width: 50px;
+    text-decoration: underline;
+}
+
+
+.eighteen {
+    border: 2px solid black;
+    padding: 10px;
+    width: 150px;
+    text-align: center;
+}
+
+.small {
+    letter-spacing: 1px;
+}
+
+.medium {
+    letter-spacing: 5px;
+}
+
+.large {
+    letter-spacing: 10px;
+}
+
+.twenty>p {
+    word-spacing: 15px;
+}
+
+
+.box1 {
+    line-height: 30px;
+    height: 200px;
+    width: 300px;
+    background-color: aqua;
+    width: 100vw;
+}
+
+.box2 {
+    line-height: 50px;
+    height: 200px;
+    width: 300px;
+    background-color: #3498db;
+}
+
+.p1{
+    font-family: 'Courier New', Courier, monospace  ;
+}
+
+.p2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.twentyp1{
+    font-style: normal;
+}
+
+
+.twentyp2{
+    font-style: italic;
+}
